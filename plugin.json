@@ -1,0 +1,23 @@
+{
+  "name": "desktop-theme",
+  "displayName": "Antigravity Theme Studio",
+  "version": "2.0.0",
+  "description": "Tùy biến hình nền, hiệu ứng kính mờ (Glassmorphism) và giao diện đồng bộ cho cả Antigravity Desktop và Antigravity IDE (Editor, Terminal WebGL & Chat Box) theo cơ chế On-Demand qua CDP, không sửa file cài đặt gốc.",
+  "author": {
+    "name": "Duy Le"
+  },
+  "keywords": [
+    "antigravity",
+    "ide",
+    "desktop",
+    "theme",
+    "wallpaper",
+    "glassmorphism",
+    "cdp"
+  ],
+  "suggestedPrompts": [
+    "Bật theme cho Antigravity Desktop và Antigravity IDE",
+    "Tắt theme về giao diện gốc",
+    "Chỉ bật theme cho Antigravity IDE"
+  ]
+}

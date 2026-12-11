@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="cosmic-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7AA2F7"/>
+      <stop offset="50%" stop-color="#BB9AF7"/>
+      <stop offset="100%" stop-color="#F7768E"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#0D111C"/>
+  <circle cx="50" cy="50" r="32" stroke="url(#cosmic-grad)" stroke-width="3" fill="none" opacity="0.4"/>
+  <circle cx="50" cy="50" r="22" fill="url(#cosmic-grad)" filter="url(#glow)" opacity="0.85"/>
+  <path d="M50 24 L52 36 L64 38 L54 44 L57 56 L48 48 L38 54 L43 43 L34 36 L46 36 Z" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="68" cy="32" r="2.5" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="28" cy="62" r="2" fill="#7AA2F7" opacity="0.9"/>
+  <circle cx="72" cy="68" r="3" fill="#BB9AF7" opacity="0.7"/>
+</svg>
